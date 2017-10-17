@@ -61,4 +61,4 @@ Message Example
 ``` feat(kafka): implement exactly once delivery
 - ensure every event published to kafka is delivered exactly once
 - implement error handling for failed delivery
-[Delivers #130635935] ```
+[Delivers #130635935]
