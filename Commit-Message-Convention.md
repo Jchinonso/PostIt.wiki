@@ -54,3 +54,11 @@ Message Footer
 Finished, fixed or delivered stories should be listed on a separate line in the footer prefixed with "Finishes", "Fixes", or "Delivers" keyword like this:
 
 ``` [(Finishes|Fixes|Delivers) #TRACKER_STORY_ID] ```
+
+Message Example
+---------------
+
+``` feat(kafka): implement exactly once delivery
+- ensure every event published to kafka is delivered exactly once
+- implement error handling for failed delivery
+[Delivers #130635935] ```
